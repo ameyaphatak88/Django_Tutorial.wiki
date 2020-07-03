@@ -65,6 +65,20 @@ To run,use following command
 python manage.py runserver
 ```
 
+## Part 3
+With more views
+e.g. add this to polls/views.py
+```
+def detail(request, question_id):
+    return HttpResponse("You're looking at question %s." % question_id)
+```
+
+e.g. add this to polls/urls.py
+```
+# ex: /polls/5/
+    path('<int:question_id>/', views.detail, name='detail'),
+```
+
 
 
 
