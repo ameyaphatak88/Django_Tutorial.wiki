@@ -79,6 +79,8 @@ e.g. add this to polls/urls.py
     path('<int:question_id>/', views.detail, name='detail'),
 ```
 
+e.g. {{questions}} means the value of the variable question
+
 
 
 
