@@ -82,7 +82,36 @@ e.g. add this to polls/urls.py
 e.g. {{questions}} means the value of the variable question
 
 
+## Part 4
+Writing a form
+Make a html file in polls/templates
+All POST forms that are targeted at internal URLs should use the {% csrf_token %} template tag.
+Write a vote() function for a polls application
 
+Use of generic view
+We’re using two generic views here: ListView and DetailView. Respectively, those two views abstract the concepts of “display a list of objects” and “display a detail page for a particular type of object.”
+
+By default, the DetailView generic view uses a template called <app name>/<model name>_detail.html.
+Similarly, the ListView generic view uses a default template called <app name>/<model name>_list.html
+
+
+## Part 6
+Add a CSS page
+e.g.
+```
+{% load static %}
+<link rel="stylesheet" type="text/css" href="{% static 'polls/style.css' %}">
+```
+Here the CSS file is here polls/static/polls/style.css
+
+Adding background image
+Put your image in polls/static/polls/images/background.gif.
+And then in style.css add the following code
+```
+body {
+    background: white url("images/background.gif") no-repeat;
+}
+```
 
 
 
